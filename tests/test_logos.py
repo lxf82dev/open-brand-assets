@@ -55,6 +55,25 @@ class LogoTests(unittest.TestCase):
             self.assertEqual(logos.fetch(self.args), 0)
         self.assertTrue(Path(self.args.output).read_bytes().startswith(b'\x89PNG\r\n\x1a\n'))
 
+    def test_dia_app_icon_is_the_unmodified_png_with_its_source(self):
+        self.args.offline = True
+        self.args.query = 'Dia browser'
+        with contextlib.redirect_stdout(io.StringIO()) as out:
+            self.assertEqual(logos.search(self.args), 0)
+        item = next(row for row in json.loads(out.getvalue())['results'] if row['id'] == 'dia')
+        self.assertEqual((item['variant'], item['format']), ('app-icon', 'png'))
+        brand = next(b for b in json.loads((ROOT / 'catalog.json').read_text())['brands'] if b['id'] == 'dia')
+        asset = brand['assets'][0]
+        self.assertEqual(asset['source']['kind'], 'official-website')
+        self.assertIn('archive_member', asset['source'])
+        self.assertEqual(brand['usage']['status'], 'unverified')
+        self.args.brand, self.args.variant = 'dia', 'app-icon'
+        self.args.output = str(self.directory / 'dia.png')
+        self.args.force = False
+        with contextlib.redirect_stdout(io.StringIO()):
+            self.assertEqual(logos.fetch(self.args), 0)
+        self.assertEqual(Path(self.args.output).read_bytes(), (ROOT / 'brands/dia/app-icon.png').read_bytes())
+
     def test_checksum_mismatch_does_not_write(self):
         catalog = json.loads((ROOT / 'catalog.json').read_text())
         catalog = copy.deepcopy(catalog)

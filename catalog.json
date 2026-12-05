@@ -99,6 +99,46 @@
       ]
     },
     {
+      "id": "dia",
+      "name": "Dia",
+      "website": "https://www.diabrowser.com",
+      "aliases": [
+        "dia browser",
+        "the browser company dia"
+      ],
+      "categories": [
+        "Browser"
+      ],
+      "usage": {
+        "status": "unverified",
+        "guidelines": null,
+        "note": "No Dia brand kit or brand guidelines were found: diabrowser.com has no press or brand page, and its Terms of Use (https://www.diabrowser.com/termsofuse) ask users to respect copyright and trademark notices without granting any logo licence. The icon is the app icon shipped in the official Dia download (Dia 1.60.1, build 92169), the current Sunglow mark introduced in Dia 1.50; the website's own favicons still show the earlier black version of the same shape. Use it only to identify Dia (nominative use); the name and mark belong to their owner and no affiliation or endorsement is implied. No blanket use or redistribution grant has been verified.",
+        "checked": "2026-12-05"
+      },
+      "assets": [
+        {
+          "id": "app-icon",
+          "file": "brands/dia/app-icon.png",
+          "format": "png",
+          "role": "app-icon",
+          "theme": "any",
+          "sha256": "049c6e8475389dfd1929ecaa260819ab04d3258036c2fa13619249c168c03956",
+          "source": {
+            "kind": "official-website",
+            "page": "https://www.diabrowser.com/",
+            "url": "https://releases.diabrowser.com/release/Dia-latest.dmg",
+            "archive_member": "Dia.app/Contents/Resources/Assets.car (AppIcon, 1024x1024 rendition)",
+            "retrieved": "2026-12-05",
+            "modifications": "Extracted from the app's asset catalog, largest rendition (1024x1024), and saved as PNG by macOS image decoding; no recolouring, cropping or resizing. The disk image (sha256 6325b28c9df637580d83fa937ebcd52a28cd2f3f7c66e6c3af04f3928a5fb671) was the one served on the retrieval date; the member is not a byte-for-byte copy of a file in the archive because the icon is stored inside a compiled asset catalog."
+          },
+          "rights": {
+            "license": "LicenseRef-Brand-Owner",
+            "note": "The project MIT license does not grant rights to this brand asset."
+          }
+        }
+      ]
+    },
+    {
       "id": "editableframes",
       "name": "EditableFrames",
       "website": "https://editableframes.stitchable.ai",

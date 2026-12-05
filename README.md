@@ -140,7 +140,7 @@ https://raw.githubusercontent.com/lxf82dev/open-brand-assets/<commit>/brands/ope
 
 ## Our complementary collection
 
-**39 files across eight brands**, collected on 2026-11-13.
+**40 files across nine brands**, collected on 2026-11-13 (Dia added 2026-12-05).
 
 | Brand | Included files | Original source |
 | --- | --- | --- |
@@ -152,10 +152,11 @@ https://raw.githubusercontent.com/lxf82dev/open-brand-assets/<commit>/brands/ope
 | [OpenRouter](brands/openrouter/) | Glyph, horizontal, and vertical in four colorways, SVG | [Official brand page](https://openrouter.ai/brand) |
 | [Stitchable](brands/stitchable/) | Owner-supplied color and mono glyphs, SVG | [Stitchable](https://stitchable.ai/) |
 | [EditableFrames](brands/editableframes/) | Owner-supplied app icon, SVG | [EditableFrames](https://editableframes.stitchable.ai/) |
+| [Dia](brands/dia/) | Current app icon (1024 px, PNG), from the official download | [Official website](https://www.diabrowser.com/) |
 
-Six brands had no matching brand paths in the original four upstream catalogs recorded in our [upstream coverage snapshot](research/upstream-coverage.json): HeyGen, Higgsfield, Runware, LibTV, Stitchable, and EditableFrames. This is a dated filename/alias check, not an exhaustive absence claim. BFL and OpenRouter already have upstream coverage; our entries provide official downloads and dated source records.
+Six brands had no matching brand paths in the original four upstream catalogs recorded in our [upstream coverage snapshot](research/upstream-coverage.json): HeyGen, Higgsfield, Runware, LibTV, Stitchable, and EditableFrames. This is a dated filename/alias check, not an exhaustive absence claim. Dia was checked on 2026-12-05 and matched none of the eleven collections. BFL and OpenRouter already have upstream coverage; our entries provide official downloads and dated source records.
 
-Files are preserved byte-for-byte. HeyGen's three official symbol SVGs embed PNG artwork and are labelled accordingly. Website icons are labelled `site-icon`. Source dates record collection or checking, not a guarantee that a vendor has kept the same identity since.
+Files are preserved byte-for-byte. HeyGen's three official symbol SVGs embed PNG artwork and are labelled accordingly. Website icons are labelled `site-icon`; Dia's icon is labelled `app-icon` because it comes from the application itself (its website icons still show the earlier black mark). Source dates record collection or checking, not a guarantee that a vendor has kept the same identity since.
 
 ## Credits to the people building the commons
 
